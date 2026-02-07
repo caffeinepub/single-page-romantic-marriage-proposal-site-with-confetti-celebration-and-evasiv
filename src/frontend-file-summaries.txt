@@ -1,0 +1,10 @@
+{
+  "frontend/src/App.tsx": "Main app component that renders the single ProposalPage without routing.",
+  "frontend/src/index.css": "Global styles with romantic pink/red OKLCH color theme and keyframe animations for floating hearts and confetti effects.",
+  "frontend/tailwind.config.js": "Tailwind configuration with extended romantic color palette and custom border radius settings.",
+  "frontend/src/pages/ProposalPage.tsx": "Main proposal page component with the heading, stationary Yes button, evasive No button with absolute positioning, and celebration overlay trigger.",
+  "frontend/src/components/HeartBackground.tsx": "Background component that renders 20 floating heart emojis with varied animations and positions using pointer-events-none.",
+  "frontend/src/components/ConfettiCelebrationOverlay.tsx": "Full-screen celebration overlay with 100 animated confetti pieces and the exact success message.",
+  "frontend/src/hooks/useEvasiveNoButton.ts": "Custom hook managing No button teleport logic with proximity detection, viewport constraints, and collision avoidance with the Yes button, now with nullable RefObject types.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file as no backend queries are required for this static proposal page."
+}

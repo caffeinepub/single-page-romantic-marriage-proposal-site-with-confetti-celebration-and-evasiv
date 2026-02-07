@@ -1,0 +1,19 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no backend logic.",
+  "feature_evidence.json": "Feature report describing UI, theming, animation, and button behavior requirements with associated files.",
+  "frontend-file-summaries.txt": "Text mapping of frontend file paths to short descriptive summaries.",
+  "frontend/index.css": "Tailwind base and custom OKLCH color variables defining light/dark romantic theme.",
+  "frontend/index.html": "HTML entry point mounting the React app and loading main.tsx.",
+  "frontend/src/App.tsx": "Root component that renders the ProposalPage.",
+  "frontend/src/components/ConfettiCelebrationOverlay.tsx": "Confetti overlay component generating animated pieces and displaying success messages.",
+  "frontend/src/components/HeartBackground.tsx": "Renders floating animated heart emojis as a non-interactive background.",
+  "frontend/src/hooks/useActor.ts": "Hook creating and managing authenticated or anonymous backend actors via react-query.",
+  "frontend/src/hooks/useEvasiveNoButton.ts": "Hook computing teleporting No-button positions and proximity-based movement logic.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Context and hooks for managing Internet Identity login, storage, and status.",
+  "frontend/src/hooks/useQueries.ts": "Stub file with no backend queries implemented.",
+  "frontend/src/index.css": "Defines Tailwind base layers, theme CSS variables for light/dark modes, and custom animations for floating and confetti effects.",
+  "frontend/src/main.tsx": "Bootstraps the React app, wrapping it with React Query and Internet Identity providers.",
+  "frontend/src/pages/ProposalPage.tsx": "Renders the proposal UI with a fixed Yes button, evasive No button, background hearts, and a confetti celebration overlay.",
+  "frontend/tailwind.config.js": "Configures Tailwind with custom colors, animations, container settings, and plugins like typography and container queries.",
+  "project_state.json": "Stores project metadata, requirements, and existing feature definitions for the proposal website."
+}

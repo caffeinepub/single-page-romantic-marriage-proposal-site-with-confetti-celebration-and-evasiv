@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Build a single-page romantic-themed marriage proposal website using HTML/CSS/vanilla JS, featuring a heading, floating heart animations, a fixed 'Yes' button that triggers a full-screen confetti celebration message, and an 'unclickable' 'No' button that teleports within the viewport (including touch support) while staying on-screen and not overlapping the 'Yes' button; responsive for mobile and desktop.",
+  "architectural_notes": [
+    "Use only HTML, CSS, and vanilla JavaScript (no external frameworks)."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-single-page-proposal-ui-that-prominently-displays-the-main-heading-text-exactly-as-gul-will-you-be-my-wife",
+      "title": "Create a single-page proposal UI that prominently displays the main heading text exactly as: \"Gul, will you be my wife?\"",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-clean-elegant-romantic-visual-theme-using-soft-pink-and-or-red-accents-with-consistent-typography-spacing-and-layout",
+      "title": "Apply a clean, elegant, romantic visual theme using soft pink and/or red accents, with consistent typography, spacing, and layout.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-floating-heart-animations-in-the-background-or-behind-the-main-content-that-continuously-and-smoothly-animate-without-blocking-button-interactions",
+      "title": "Add floating heart animations in the background (or behind the main content) that continuously and smoothly animate without blocking button interactions.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-large-inviting-yes-button-that-stays-in-a-fixed-stable-position-does-not-move-as-part-of-the-evasive-behavior-on-click-tap-trigger-a-full-screen-celebration-overlay-with-confetti-animation-and-display-the-message-exactly-i-knew-you-d-say-yes-i-love-you",
+      "title": "Implement a large, inviting \"Yes\" button that stays in a fixed, stable position (does not move as part of the evasive behavior). On click/tap, trigger a full-screen celebration overlay with confetti animation and display the message exactly: \"I knew you'd say yes! I love you!\"",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-an-unclickable-no-button-that-instantly-teleports-to-a-random-position-within-the-visible-viewport-whenever-the-mouse-cursor-gets-close-to-it-or-hovers-over-it-also-support-mobile-by-triggering-the-teleport-on-touchstart",
+      "title": "Implement an \"unclickable\" \"No\" button that instantly teleports to a random position within the visible viewport whenever the mouse cursor gets close to it or hovers over it. Also support mobile by triggering the teleport on \"touchstart\".",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-constrain-the-no-button-teleport-logic-so-the-button-never-appears-off-screen-never-renders-behind-the-yes-button-and-does-not-overlap-the-yes-button",
+      "title": "Constrain the No-button teleport logic so the button never appears off-screen, never renders behind the Yes button, and does not overlap the Yes button.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-make-the-layout-and-interactions-responsive-for-both-mobile-and-desktop-including-readable-heading-accessible-button-sizes-and-correct-viewport-calculations-for-no-button-teleporting",
+      "title": "Make the layout and interactions responsive for both mobile and desktop (including readable heading, accessible button sizes, and correct viewport calculations for No-button teleporting).",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create single-page romantic proposal site with heading 'Gul, will you be my wife?', elegant pink/red styling, and floating heart animations",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Implement large fixed-position 'Yes' button that triggers full-screen celebration (confetti + message: 'I knew you'd say yes! I love you!')",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Implement 'No' button that teleports to random on-screen positions when cursor approaches/hover, ensuring it stays within viewport and not behind/overlapping the 'Yes' button",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Make interactions responsive for mobile/desktop, including handling touchstart behavior for the moving 'No' button",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Single-page romantic marriage proposal site with confetti celebration and evasive No button",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

@@ -1,0 +1,140 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-single-page-proposal-ui-that-prominently-displays-the-main-heading-text-exactly-as-gul-will-you-be-my-wife",
+      "featureTitle": "Create a single-page proposal UI that prominently displays the main heading text exactly as: \"Gul, will you be my wife?\"",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/ProposalPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-clean-elegant-romantic-visual-theme-using-soft-pink-and-or-red-accents-with-consistent-typography-spacing-and-layout",
+      "featureTitle": "Apply a clean, elegant, romantic visual theme using soft pink and/or red accents, with consistent typography, spacing, and layout.",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/src/pages/ProposalPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-floating-heart-animations-in-the-background-or-behind-the-main-content-that-continuously-and-smoothly-animate-without-blocking-button-interactions",
+      "featureTitle": "Add floating heart animations in the background (or behind the main content) that continuously and smoothly animate without blocking button interactions.",
+      "files": [
+        "frontend/src/components/HeartBackground.tsx",
+        "frontend/src/index.css",
+        "frontend/src/pages/ProposalPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-a-large-inviting-yes-button-that-stays-in-a-fixed-stable-position-does-not-move-as-part-of-the-evasive-behavior-on-click-tap-trigger-a-full-screen-celebration-overlay-with-confetti-animation-and-display-the-message-exactly-i-knew-you-d-say-yes-i-love-you",
+      "featureTitle": "Implement a large, inviting \"Yes\" button that stays in a fixed, stable position (does not move as part of the evasive behavior). On click/tap, trigger a full-screen celebration overlay with confetti animation and display the message exactly: \"I knew you'd say yes! I love you!\"",
+      "files": [
+        "frontend/src/components/ConfettiCelebrationOverlay.tsx",
+        "frontend/src/pages/ProposalPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-an-unclickable-no-button-that-instantly-teleports-to-a-random-position-within-the-visible-viewport-whenever-the-mouse-cursor-gets-close-to-it-or-hovers-over-it-also-support-mobile-by-triggering-the-teleport-on-touchstart",
+      "featureTitle": "Implement an \"unclickable\" \"No\" button that instantly teleports to a random position within the visible viewport whenever the mouse cursor gets close to it or hovers over it. Also support mobile by triggering the teleport on \"touchstart\".",
+      "files": [
+        "frontend/src/hooks/useEvasiveNoButton.ts",
+        "frontend/src/pages/ProposalPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-constrain-the-no-button-teleport-logic-so-the-button-never-appears-off-screen-never-renders-behind-the-yes-button-and-does-not-overlap-the-yes-button",
+      "featureTitle": "Constrain the No-button teleport logic so the button never appears off-screen, never renders behind the Yes button, and does not overlap the Yes button.",
+      "files": [
+        "frontend/src/hooks/useEvasiveNoButton.ts",
+        "frontend/src/pages/ProposalPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-make-the-layout-and-interactions-responsive-for-both-mobile-and-desktop-including-readable-heading-accessible-button-sizes-and-correct-viewport-calculations-for-no-button-teleporting",
+      "featureTitle": "Make the layout and interactions responsive for both mobile and desktop (including readable heading, accessible button sizes, and correct viewport calculations for No-button teleporting).",
+      "files": [
+        "frontend/src/hooks/useEvasiveNoButton.ts",
+        "frontend/src/index.css",
+        "frontend/src/pages/ProposalPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

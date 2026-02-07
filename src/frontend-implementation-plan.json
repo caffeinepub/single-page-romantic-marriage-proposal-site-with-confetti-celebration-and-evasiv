@@ -1,0 +1,164 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Romantic single-page proposal with hearts, evasive No button, and confetti celebration",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Render a single-page proposal UI with the exact heading text.",
+      "acceptanceCriteria": [
+        "On load, the page shows the heading text exactly (same capitalization and punctuation).",
+        "The page is a single screen/route (no multi-page flow required)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Create the app root that renders a single proposal screen and prominently displays the heading exactly: \"Gul, will you be my wife?\"; wire the proposal page as the only screen."
+        },
+        {
+          "path": "frontend/src/pages/ProposalPage.tsx",
+          "operation": "create",
+          "description": "Implement the single-page proposal layout and ensure the main heading text is exactly \"Gul, will you be my wife?\"."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Apply a clean, elegant romantic theme with soft pink/red accents and consistent typography/layout.",
+      "acceptanceCriteria": [
+        "The primary accent colors are soft pink/red (avoid blue/purple accents).",
+        "Design is coherent and consistently applied across the page (heading, buttons, background)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Add Tailwind base layers and define romantic theme styling (soft pink/red accents, consistent typography/spacing) using existing global styling entry points."
+        },
+        {
+          "path": "frontend/src/pages/ProposalPage.tsx",
+          "operation": "modify",
+          "description": "Use the shadcn-ui Button component to provide consistent, elegant button styling aligned with the romantic theme. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Add continuously animating floating hearts behind the content without blocking interactions.",
+      "acceptanceCriteria": [
+        "Hearts are visibly floating/animating continuously.",
+        "Hearts do not intercept pointer events; Yes/No buttons remain clickable/interactive.",
+        "Animation performs smoothly on both desktop and mobile viewports."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HeartBackground.tsx",
+          "operation": "create",
+          "description": "Create a lightweight background hearts layer (e.g., repeated heart elements with CSS/Tailwind animations) positioned behind main content and with pointer-events disabled to avoid intercepting clicks."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Define keyframes/utility classes for smooth, continuous floating heart animations and ensure the background layer uses pointer-events: none."
+        },
+        {
+          "path": "frontend/src/pages/ProposalPage.tsx",
+          "operation": "modify",
+          "description": "Render the HeartBackground behind the proposal content and ensure stacking order keeps buttons fully interactive."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Add a stationary large Yes button that triggers a full-screen confetti celebration overlay with exact message.",
+      "acceptanceCriteria": [
+        "The Yes button remains stationary throughout normal interactions (including when the No button moves).",
+        "Clicking/tapping Yes shows a full-screen overlay/celebration state.",
+        "Confetti animation is visible during the celebration.",
+        "The celebration text is exactly: \"I knew you'd say yes! I love you!\"",
+        "The celebration overlay visually covers the full viewport on both mobile and desktop."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ConfettiCelebrationOverlay.tsx",
+          "operation": "create",
+          "description": "Implement a full-viewport overlay component that displays confetti animation and the exact message \"I knew you'd say yes! I love you!\"; ensure it covers the viewport on mobile/desktop."
+        },
+        {
+          "path": "frontend/src/pages/ProposalPage.tsx",
+          "operation": "modify",
+          "description": "Add a large, inviting stationary Yes button (use the shadcn-ui Button component for styling consistency). On click/tap, show ConfettiCelebrationOverlay. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Implement an evasive No button that teleports on hover, proximity, and touchstart.",
+      "acceptanceCriteria": [
+        "On desktop, the No button moves away when the pointer hovers over it and also when the pointer gets near it (proximity trigger).",
+        "On mobile/touch devices, the No button teleports on touchstart.",
+        "The movement is immediate (no slow transition required for the teleport)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/hooks/useEvasiveNoButton.ts",
+          "operation": "create",
+          "description": "Create a hook to manage No-button teleport behavior: handle hover, pointer proximity (e.g., via pointermove distance checks), and touchstart to immediately reposition the button within the viewport."
+        },
+        {
+          "path": "frontend/src/pages/ProposalPage.tsx",
+          "operation": "modify",
+          "description": "Integrate the evasive No button using the useEvasiveNoButton hook; use the shadcn-ui Button component for the No button while applying absolute positioning for teleport behavior. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Constrain No-button teleport positions to stay on-screen and never overlap or appear behind the Yes button.",
+      "acceptanceCriteria": [
+        "After each teleport, the No button’s full bounding box is within the visible viewport (no clipping).",
+        "After each teleport, the No button does not overlap the Yes button (their bounding boxes do not intersect).",
+        "The No button remains visually on top of the background and is not obscured by the Yes button."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/hooks/useEvasiveNoButton.ts",
+          "operation": "modify",
+          "description": "Add bounding-box constraints: measure No and Yes button rects, compute random positions fully inside the viewport, and reject positions that intersect the Yes button; ensure z-index/stacking keeps No above background and not obscured."
+        },
+        {
+          "path": "frontend/src/pages/ProposalPage.tsx",
+          "operation": "modify",
+          "description": "Provide refs/measurements for both Yes and No buttons and ensure layout positioning supports overlap checks and correct stacking order."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Ensure responsive layout and correct viewport-based teleport calculations across mobile/desktop and resize/orientation changes.",
+      "acceptanceCriteria": [
+        "On narrow screens, content fits without horizontal scrolling and buttons remain usable.",
+        "Viewport-based teleport calculations adapt correctly after resize/orientation changes.",
+        "Touch interactions behave as specified on mobile (No teleports on touchstart; Yes triggers celebration on tap)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ProposalPage.tsx",
+          "operation": "modify",
+          "description": "Make the proposal layout responsive (typography scaling, button sizes, spacing) and ensure buttons remain easily tappable without horizontal scrolling."
+        },
+        {
+          "path": "frontend/src/hooks/useEvasiveNoButton.ts",
+          "operation": "modify",
+          "description": "Update viewport calculations on resize/orientation change (e.g., re-read viewport size and re-clamp current position) and ensure touchstart/hover/proximity behaviors remain correct across device types."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add any necessary responsive global styling adjustments (e.g., safe-area padding considerations) to keep the single-screen layout usable on mobile."
+        }
+      ]
+    }
+  ]
+}

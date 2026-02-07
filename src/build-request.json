@@ -1,0 +1,158 @@
+{
+  "kind": "build_request",
+  "title": "Single-page romantic marriage proposal site with confetti celebration and evasive No button",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a single-page proposal UI that prominently displays the main heading text exactly as: \"Gul, will you be my wife?\"",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Main Heading: 'Gul, will you be my wife?'"
+        ]
+      },
+      "acceptanceCriteria": [
+        "On load, the page shows the heading text exactly (same capitalization and punctuation).",
+        "The page is a single screen/route (no multi-page flow required)."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Apply a clean, elegant, romantic visual theme using soft pink and/or red accents, with consistent typography, spacing, and layout.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Use a clean, elegant design with soft pink or red accents"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The primary accent colors are soft pink/red (avoid blue/purple accents).",
+        "Design is coherent and consistently applied across the page (heading, buttons, background)."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Add floating heart animations in the background (or behind the main content) that continuously and smoothly animate without blocking button interactions.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "floating heart animations"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hearts are visibly floating/animating continuously.",
+        "Hearts do not intercept pointer events; Yes/No buttons remain clickable/interactive.",
+        "Animation performs smoothly on both desktop and mobile viewports."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Implement a large, inviting \"Yes\" button that stays in a fixed, stable position (does not move as part of the evasive behavior). On click/tap, trigger a full-screen celebration overlay with confetti animation and display the message exactly: \"I knew you'd say yes! I love you!\"",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Yes Button: This button should be large, inviting, and stay in one place. When clicked, it should trigger a full-screen celebration with confetti and a message saying 'I knew you'd say yes! I love you!'"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The Yes button remains stationary throughout normal interactions (including when the No button moves).",
+        "Clicking/tapping Yes shows a full-screen overlay/celebration state.",
+        "Confetti animation is visible during the celebration.",
+        "The celebration text is exactly: \"I knew you'd say yes! I love you!\"",
+        "The celebration overlay visually covers the full viewport on both mobile and desktop."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Implement an \"unclickable\" \"No\" button that instantly teleports to a random position within the visible viewport whenever the mouse cursor gets close to it or hovers over it. Also support mobile by triggering the teleport on \"touchstart\".",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "No Button: This button needs to be 'unclickable.' Write a JavaScript function so that whenever the mouse cursor gets close to it or hovers over it, the button instantly teleports to a random position within the visible screen area.",
+          "If she’s using a phone, the AI might need to set it to jump on \"touchstart\""
+        ]
+      },
+      "acceptanceCriteria": [
+        "On desktop, the No button moves away when the pointer hovers over it and also when the pointer gets near it (proximity trigger).",
+        "On mobile/touch devices, the No button teleports on touchstart.",
+        "The movement is immediate (no slow transition required for the teleport)."
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Constrain the No-button teleport logic so the button never appears off-screen, never renders behind the Yes button, and does not overlap the Yes button.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Ensure the 'No' button doesn't jump off-screen or behind the 'Yes' button."
+        ]
+      },
+      "acceptanceCriteria": [
+        "After each teleport, the No button’s full bounding box is within the visible viewport (no clipping).",
+        "After each teleport, the No button does not overlap the Yes button (their bounding boxes do not intersect).",
+        "The No button remains visually on top of the background and is not obscured by the Yes button."
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Make the layout and interactions responsive for both mobile and desktop (including readable heading, accessible button sizes, and correct viewport calculations for No-button teleporting).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Make it responsive so it works on both mobile and desktop."
+        ]
+      },
+      "acceptanceCriteria": [
+        "On narrow screens, content fits without horizontal scrolling and buttons remain usable.",
+        "Viewport-based teleport calculations adapt correctly after resize/orientation changes.",
+        "Touch interactions behave as specified on mobile (No teleports on touchstart; Yes triggers celebration on tap)."
+      ]
+    }
+  ],
+  "constraints": [
+    "Frontend must be implemented within the existing React + TypeScript + Tailwind template (do not introduce a separate plain-HTML-only build).",
+    "Do not edit any files under frontend/src/components/ui or other immutable paths listed in SYSTEM_CONTEXT; compose existing UI components instead if needed.",
+    "No backend functionality is required for this feature; do not add persistence/auth unless explicitly requested."
+  ],
+  "nonGoals": [
+    "Adding multi-page navigation, user accounts, or saving the response result to backend storage.",
+    "Integrating third-party auth providers or real-time messaging.",
+    "Adding external map/location features or any non-requested content beyond the proposal page."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}
